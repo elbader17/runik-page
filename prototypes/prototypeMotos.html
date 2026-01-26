@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concesionaria Oficial Multimarca</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Animaciones Personalizadas */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.98); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        
+        @keyframes slowZoom {
+            from { transform: scale(1); }
+            to { transform: scale(1.1); }
+        }
+        .animate-slowZoom {
+            animation: slowZoom 20s linear infinite alternate;
+        }
+
+        /* Utilidad para ocultar scrollbar en modal pero permitir scroll */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 selection:bg-blue-500 selection:text-white">
+
+    <!-- HEADER -->
+    <header id="main-header" class="fixed w-full z-50 transition-all duration-300 bg-gradient-to-b from-black/90 to-transparent py-4">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <div class="bg-white/10 p-2 rounded-lg backdrop-blur-sm border border-white/10">
+                    <img 
+                        src="https://i.imgur.com/euUVlfY.png" 
+                        alt="Logo Concesionaria" 
+                        class="h-10 md:h-12 w-auto object-contain brightness-125 filter drop-shadow-lg"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"
+                    >
+                    <span class="hidden text-white font-bold text-xl px-2">BAJAJ</span>
+                </div>
+                <div class="hidden sm:block leading-tight text-white">
+                    <p class="font-bold text-sm tracking-widest uppercase text-blue-400">Concesionaria</p>
+                    <p class="font-black text-lg tracking-wide uppercase">Oficial</p>
+                </div>
+            </div>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex gap-8">
+                <a href="#modelos" class="text-white font-medium hover:text-blue-400 transition-colors drop-shadow-sm text-sm uppercase tracking-wider border-b-2 border-transparent hover:border-blue-400 pb-1">Modelos</a>
+                <a href="#financiacion" class="text-white font-medium hover:text-blue-400 transition-colors drop-shadow-sm text-sm uppercase tracking-wider border-b-2 border-transparent hover:border-blue-400 pb-1">Financiación</a>
+                <a href="#servicio" class="text-white font-medium hover:text-blue-400 transition-colors drop-shadow-sm text-sm uppercase tracking-wider border-b-2 border-transparent hover:border-blue-400 pb-1">Servicio</a>
+                <a href="#contacto" class="text-white font-medium hover:text-blue-400 transition-colors drop-shadow-sm text-sm uppercase tracking-wider border-b-2 border-transparent hover:border-blue-400 pb-1">Contacto</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-white hover:text-blue-400 transition-colors">
+                <i data-lucide="menu" class="w-7 h-7"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-slate-900 text-white shadow-xl flex-col items-center py-6 gap-6 border-t border-slate-800 animate-fadeIn md:hidden">
+            <a href="#modelos" class="mobile-link text-lg font-medium hover:text-blue-400 w-full text-center py-2 active:bg-slate-800">Modelos</a>
+            <a href="#financiacion" class="mobile-link text-lg font-medium hover:text-blue-400 w-full text-center py-2 active:bg-slate-800">Financiación</a>
+            <a href="#servicio" class="mobile-link text-lg font-medium hover:text-blue-400 w-full text-center py-2 active:bg-slate-800">Servicio</a>
+            <a href="#contacto" class="mobile-link text-lg font-medium hover:text-blue-400 w-full text-center py-2 active:bg-slate-800">Contacto</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative h-[700px] flex items-center justify-center overflow-hidden">
+        <!-- Background -->
+        <div class="absolute inset-0 z-0">
+            <img 
+                src="https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?auto=format&fit=crop&q=80&w=1920" 
+                alt="Fondo Motos" 
+                class="w-full h-full object-cover scale-105 animate-slowZoom"
+            />
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-900/95 via-blue-900/60 to-transparent"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="relative z-10 container mx-auto px-4 text-white mt-16 md:mt-0">
+            <div class="max-w-3xl border-l-4 border-blue-500 pl-6 md:pl-10">
+                <span class="inline-block bg-blue-600/20 backdrop-blur-md border border-blue-500/30 text-blue-300 text-xs font-bold px-3 py-1 rounded-full mb-6 uppercase tracking-widest shadow-[0_0_15px_rgba(59,130,246,0.5)]">
+                    Líderes en el mercado
+                </span>
+                <h1 class="text-5xl md:text-7xl font-black mb-6 leading-[0.9] tracking-tight drop-shadow-2xl">
+                    POTENCIA <br/>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">TU DESTINO</span>
+                </h1>
+                <p class="text-lg md:text-xl mb-10 font-light text-slate-300 max-w-xl leading-relaxed">
+                    Descubrí la gama completa de Bajaj, Yamaha, Honda y más. Financiación exclusiva con DNI y entrega inmediata en todas las unidades.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#modelos" class="group bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-lg font-bold transition-all transform hover:translate-y-[-2px] shadow-lg shadow-blue-600/40 flex items-center justify-center gap-2">
+                        Ver Catálogo <i data-lucide="arrow-right" class="group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#" onclick="contactWhatsApp()" class="bg-white/5 backdrop-blur-md hover:bg-white/10 text-white border border-white/20 px-8 py-4 rounded-lg font-bold transition-all flex items-center justify-center gap-2 hover:border-blue-400/50">
+                        Hablar con un Asesor
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRANDS BANNER -->
+    <div class="bg-slate-950 py-8 border-b border-slate-800 overflow-hidden relative">
+        <div class="absolute top-0 left-0 w-20 h-full bg-gradient-to-r from-slate-950 to-transparent z-10"></div>
+        <div class="absolute top-0 right-0 w-20 h-full bg-gradient-to-l from-slate-950 to-transparent z-10"></div>
+        <div class="container mx-auto px-4 flex flex-wrap justify-center gap-8 md:gap-20 opacity-60 grayscale hover:grayscale-0 transition-all duration-700 select-none">
+            <span class="text-slate-400 hover:text-blue-400 font-black text-2xl md:text-3xl tracking-widest cursor-default transition-colors">BAJAJ</span>
+            <span class="text-slate-400 hover:text-blue-400 font-black text-2xl md:text-3xl tracking-widest cursor-default transition-colors">YAMAHA</span>
+            <span class="text-slate-400 hover:text-blue-400 font-black text-2xl md:text-3xl tracking-widest cursor-default transition-colors">HONDA</span>
+            <span class="text-slate-400 hover:text-blue-400 font-black text-2xl md:text-3xl tracking-widest cursor-default transition-colors">KAWASAKI</span>
+            <span class="text-slate-400 hover:text-blue-400 font-black text-2xl md:text-3xl tracking-widest cursor-default transition-colors">KTM</span>
+            <span class="text-slate-400 hover:text-blue-400 font-black text-2xl md:text-3xl tracking-widest cursor-default transition-colors">CORVEN</span>
+        </div>
+    </div>
+
+    <!-- MODELS GRID -->
+    <section id="modelos" class="py-24 bg-slate-50 relative">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4 border-b border-slate-200 pb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-2">
+                        <div class="h-1 w-10 bg-blue-600"></div>
+                        <span class="text-blue-600 font-bold uppercase tracking-widest text-sm">Nuestro Stock</span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black text-slate-900">Motos Destacadas</h2>
+                </div>
+                <a href="#" class="hidden md:flex items-center text-blue-600 font-bold hover:text-blue-800 transition-colors group">
+                    Ver todo el stock <i data-lucide="arrow-right" class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <!-- Grid Container populated by JS -->
+            <div id="bikes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cards will be injected here -->
+            </div>
+            
+            <div class="mt-12 text-center md:hidden">
+                <a href="#" class="inline-flex items-center text-blue-600 font-bold hover:text-blue-800 transition-colors border border-blue-200 px-6 py-3 rounded-lg hover:bg-blue-50">
+                    Ver todo el stock <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINANCING SECTION -->
+    <section id="financiacion" class="py-24 bg-slate-900 relative overflow-hidden">
+        <!-- Abstract Shapes -->
+        <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[100px] -mr-40 -mt-40 animate-pulse"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-cyan-500/10 rounded-full blur-[80px] -ml-20 -mb-20"></div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="bg-gradient-to-br from-slate-800 via-slate-900 to-black border border-slate-700/50 rounded-3xl p-8 md:p-16 flex flex-col lg:flex-row items-center justify-between gap-12 shadow-2xl relative overflow-hidden group">
+                <!-- Shine effect -->
+                <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+
+                <div class="max-w-2xl relative z-10">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="bg-yellow-500/20 p-2 rounded-full">
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                        </div>
+                        <span class="text-yellow-400 font-bold uppercase tracking-widest text-sm">Oportunidad Única</span>
+                    </div>
+                    <h2 class="text-4xl md:text-6xl font-black text-white mb-6 leading-none">
+                        ¿Tu moto? <br/>
+                        <span class="text-blue-500">Es Ahora.</span>
+                    </h2>
+                    <p class="text-slate-400 text-lg mb-10 leading-relaxed max-w-lg">
+                        Accedé a tu 0km con la mejor financiación del mercado. Cuotas fijas, créditos prendarios y planes a medida solo con tu DNI.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center gap-3 bg-slate-800/50 border border-slate-700 px-4 py-2 rounded-full text-slate-200 text-sm font-medium hover:border-blue-500/50 transition-colors">
+                            <i data-lucide="check" class="w-4 h-4 text-blue-500"></i> Créditos Personales
+                        </div>
+                        <div class="flex items-center gap-3 bg-slate-800/50 border border-slate-700 px-4 py-2 rounded-full text-slate-200 text-sm font-medium hover:border-blue-500/50 transition-colors">
+                            <i data-lucide="check" class="w-4 h-4 text-blue-500"></i> Ahora 12 y 18
+                        </div>
+                        <div class="flex items-center gap-3 bg-slate-800/50 border border-slate-700 px-4 py-2 rounded-full text-slate-200 text-sm font-medium hover:border-blue-500/50 transition-colors">
+                            <i data-lucide="check" class="w-4 h-4 text-blue-500"></i> Tarjetas Bancarias
+                        </div>
+                        <div class="flex items-center gap-3 bg-slate-800/50 border border-slate-700 px-4 py-2 rounded-full text-slate-200 text-sm font-medium hover:border-blue-500/50 transition-colors">
+                            <i data-lucide="check" class="w-4 h-4 text-blue-500"></i> Plan Canje
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-auto flex flex-col gap-4 min-w-[300px] relative z-10">
+                    <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700 mb-2">
+                        <p class="text-slate-400 text-xs uppercase tracking-wider mb-1 text-center">Cuotas desde</p>
+                        <p class="text-4xl font-black text-white text-center">$150.000<span class="text-sm font-normal text-slate-500">/mes</span></p>
+                    </div>
+                    <a href="#" onclick="contactWhatsApp('Consulta General')" class="bg-blue-600 hover:bg-blue-500 text-white py-4 rounded-xl font-bold text-center transition-all shadow-lg shadow-blue-900/40 flex items-center justify-center gap-2 transform hover:scale-[1.02]">
+                        <i data-lucide="phone" class="w-5 h-5"></i> Solicitar Crédito
+                    </a>
+                    <button class="bg-transparent hover:bg-slate-800 text-white py-4 rounded-xl font-bold transition-all border border-slate-600 hover:border-slate-500 flex items-center justify-center gap-2">
+                        <i data-lucide="map-pin" class="w-5 h-5 text-slate-400"></i> Ver Sucursales
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto" class="bg-black text-slate-400 pt-24 pb-12 border-t border-slate-900">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-2">
+                <div class="flex items-center gap-3 mb-6 opacity-80">
+                    <img src="https://i.imgur.com/euUVlfY.png" alt="Logo" class="h-10 w-auto filter brightness-0 invert" onerror="this.style.display='none'">
+                    <span class="text-white font-bold text-xl tracking-tighter">CONCESIONARIA</span>
+                </div>
+                <p class="text-slate-500 max-w-sm mb-8 leading-relaxed text-sm">
+                    Somos tu nexo con la libertad. Más de 15 años acercándote a las mejores marcas del mundo. Servicio técnico especializado y repuestos originales.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center hover:bg-blue-600 hover:border-blue-600 hover:text-white transition-all group">
+                        <i data-lucide="instagram" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center hover:bg-blue-800 hover:border-blue-800 hover:text-white transition-all group">
+                        <i data-lucide="facebook" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold text-lg mb-6 flex items-center gap-2"><i data-lucide="map-pin" class="w-5 h-5 text-blue-500"></i> Ubicación</h4>
+                <div class="space-y-4 text-sm">
+                    <div class="flex flex-col gap-1">
+                        <p class="font-medium text-slate-300">Casa Central</p>
+                        <p>Av. Libertador 2300, Olivos</p>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                        <p class="font-medium text-slate-300">Sucursal Centro</p>
+                        <p>Av. Córdoba 4500, CABA</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-lg mb-6 flex items-center gap-2"><i data-lucide="phone" class="w-5 h-5 text-blue-500"></i> Contacto</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex justify-between items-center border-b border-slate-900 pb-2"><span>Ventas</span> <span class="text-white font-medium">0810-999-6686</span></li>
+                    <li class="flex justify-between items-center border-b border-slate-900 pb-2"><span>Whatsapp</span> <span class="text-white font-medium">11-1234-5678</span></li>
+                    <li class="flex justify-between items-center border-b border-slate-900 pb-2"><span>Taller</span> <span class="text-white font-medium">11-8765-4321</span></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container mx-auto px-4 pt-8 border-t border-slate-900 flex flex-col md:flex-row justify-between items-center text-xs text-slate-600 font-medium tracking-wide">
+            <p>© 2024 Concesionaria Oficial. Todos los derechos reservados.</p>
+            <div class="flex gap-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-blue-500 transition-colors">Política de Privacidad</a>
+                <a href="#" class="hover:text-blue-500 transition-colors">Términos y Condiciones</a>
+                <a href="#" class="hover:text-blue-500 transition-colors">Defensa al Consumidor</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL (Hidden by default) -->
+    <div id="modal-container" class="fixed inset-0 z-[60] flex items-center justify-center p-4 hidden">
+        <div class="absolute inset-0 bg-slate-900/80 backdrop-blur-sm transition-opacity" onclick="closeModal()"></div>
+        
+        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-5xl max-h-[95vh] overflow-y-auto no-scrollbar relative z-10 flex flex-col md:flex-row animate-fadeIn overflow-hidden">
+            <button onclick="closeModal()" class="absolute top-4 right-4 bg-white/20 backdrop-blur md:bg-slate-100 hover:bg-slate-200 text-slate-800 p-2 rounded-full z-20 transition-colors">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+
+            <!-- Modal Image Side -->
+            <div class="w-full md:w-3/5 bg-slate-100 relative h-64 md:h-auto group">
+                <img id="modal-img" src="" alt="Moto" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent md:hidden"></div>
+                <div class="absolute bottom-6 left-6 md:hidden text-white">
+                    <p id="modal-brand-mobile" class="text-blue-400 font-bold text-xs uppercase mb-1">MARCA</p>
+                    <h2 id="modal-model-mobile" class="text-3xl font-bold">Modelo</h2>
+                </div>
+            </div>
+
+            <!-- Modal Content Side -->
+            <div class="w-full md:w-2/5 p-8 md:p-10 flex flex-col bg-white">
+                <div class="hidden md:block mb-8">
+                    <div class="flex items-center gap-2 mb-3">
+                        <span id="modal-category" class="bg-blue-50 text-blue-700 px-3 py-1 rounded text-xs font-bold uppercase tracking-widest border border-blue-100">Categoría</span>
+                        <span id="modal-brand" class="text-slate-400 font-bold uppercase text-xs tracking-widest">MARCA</span>
+                    </div>
+                    <h2 id="modal-model" class="text-4xl lg:text-5xl font-black text-slate-900 leading-none">MODELO</h2>
+                </div>
+                
+                <div class="mb-8 p-4 bg-slate-50 rounded-xl border border-slate-100">
+                    <p class="text-slate-400 text-xs mb-1 uppercase tracking-wider font-bold">Valor de referencia</p>
+                    <div class="flex items-baseline gap-2">
+                        <span id="modal-price" class="text-3xl font-black text-slate-900 tracking-tight">$0</span>
+                    </div>
+                    <div class="mt-2 flex items-center gap-2 text-green-600 text-xs font-bold">
+                        <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div> Entrega Inmediata
+                    </div>
+                </div>
+
+                <div class="space-y-6 mb-8 flex-grow">
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-4 text-sm uppercase tracking-wider flex items-center gap-2">
+                            <div class="w-1 h-4 bg-blue-500 rounded-full"></div> Ficha Técnica
+                        </h3>
+                        <ul id="modal-features" class="space-y-3">
+                            <!-- Features injected via JS -->
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-auto space-y-3 pt-6 border-t border-slate-100">
+                    <a id="modal-whatsapp-btn" href="#" target="_blank" class="flex items-center justify-center gap-2 w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-xl transition-all shadow-lg shadow-green-500/20 transform hover:-translate-y-1">
+                        <i data-lucide="phone" class="w-5 h-5"></i> Quiero esta moto
+                    </a>
+                    <p class="text-center text-[10px] text-slate-400 leading-tight px-4">
+                        Los precios no incluyen gastos de patentamiento, flete ni formularios. Fotos a modo ilustrativo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FLOATING WHATSAPP -->
+    <a href="#" onclick="contactWhatsApp()" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-[0_4px_20px_rgba(34,197,94,0.4)] z-40 transition-all hover:scale-110 flex items-center justify-center group">
+        <i data-lucide="phone" class="w-7 h-7"></i>
+        <span class="absolute right-full mr-4 bg-white text-slate-900 px-4 py-2 rounded-xl text-sm font-bold shadow-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none translate-x-2 group-hover:translate-x-0 duration-300">
+            ¿Te asesoramos?
+        </span>
+    </a>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // --- DATA ---
+        const motorcycles = [
+            {
+                id: 1,
+                brand: "Bajaj",
+                model: "Rouser NS 200",
+                category: "Naked Sport",
+                price: 4890000,
+                image: "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&q=80&w=800",
+                features: ["Motor 4 tiempos, 4 válvulas", "Refrigeración líquida", "Frenos ABS delanteros", "Potencia: 24.5 HP"],
+                tag: "Más Vendida"
+            },
+            {
+                id: 2,
+                brand: "Bajaj",
+                model: "Dominar 400",
+                category: "Sport Tourer",
+                price: 8500000,
+                image: "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&q=80&w=800",
+                features: ["Motor DOHC 373cc", "Accesorios Touring incluidos", "Doble árbol de levas", "40 HP de potencia"],
+                tag: "Tope de Gama"
+            },
+            {
+                id: 3,
+                brand: "Yamaha",
+                model: "MT-03",
+                category: "Naked Sport",
+                price: 9200000,
+                image: "https://motosfast.com/cdn/shop/files/MT-03-ABS-2025-03.jpg?v=1742941729&width=1024",
+                features: ["Motor bicilíndrico 321cc", "Frenos ABS de serie", "Iluminación Full LED", "Diseño 'Dark Side of Japan'"],
+                tag: "Destacada"
+            },
+            {
+                id: 4,
+                brand: "Honda",
+                model: "CB 500X",
+                category: "Adventure",
+                price: 14500000,
+                image: "https://images.unsplash.com/photo-1558981285-6f0c94958bb6?auto=format&fit=crop&q=80&w=800",
+                features: ["Suspensión de largo recorrido", "Motor bicilíndrico 471cc", "Ideal para ruta y tierra", "Pantalla LCD digital"],
+                tag: "Viajera"
+            },
+            {
+                id: 5,
+                brand: "KTM",
+                model: "Duke 200",
+                category: "Naked Street",
+                price: 5800000,
+                image: "https://ktmargentina.com.ar/wp-content/uploads/2024/07/2023_KTM_200_DUKE_img_05.png",
+                features: ["Chasis multitubular ligero", "Suspensión WP APEX", "Frenos ByBre de alto rendimiento", "Instrumentación digital"],
+                tag: "Potencia"
+            },
+            {
+                id: 6,
+                brand: "Corven",
+                model: "Triax 250",
+                category: "Enduro",
+                price: 3200000,
+                image: "https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?auto=format&fit=crop&q=80&w=800",
+                features: ["Doble propósito", "Frenos a disco en ambas ruedas", "Arranque eléctrico y patada", "Suspensión reforzada"],
+                tag: "Todo Terreno"
+            }
+        ];
+
+        // --- UTILS ---
+        const formatPrice = (price) => {
+            return new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 }).format(price);
+        };
+
+        const contactWhatsApp = (text = null) => {
+            const phone = "5491112345678";
+            const message = text || "Hola! Quisiera consultar sobre las motos disponibles.";
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        };
+
+        // --- RENDER GRID ---
+        const gridContainer = document.getElementById('bikes-grid');
+        
+        motorcycles.forEach(bike => {
+            const card = document.createElement('div');
+            card.className = "group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-2xl hover:shadow-blue-900/10 transition-all duration-500 cursor-pointer border border-slate-100 flex flex-col";
+            card.onclick = () => openModal(bike.id);
+            
+            card.innerHTML = `
+                <div class="relative h-72 overflow-hidden bg-slate-100">
+                    <span class="absolute top-4 left-4 bg-blue-600 text-white text-[10px] font-black px-3 py-1.5 rounded uppercase tracking-widest shadow-lg z-10">
+                        ${bike.tag}
+                    </span>
+                    <img src="${bike.image}" alt="${bike.brand} ${bike.model}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/20 transition-colors duration-300"></div>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <div class="bg-white/90 backdrop-blur text-slate-900 px-6 py-3 rounded-lg font-bold transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 shadow-xl">
+                            Ver Detalles
+                        </div>
+                    </div>
+                </div>
+                <div class="p-8 flex flex-col flex-grow relative">
+                    <div class="absolute top-0 right-8 transform -translate-y-1/2 bg-blue-500 text-white w-12 h-12 flex items-center justify-center rounded-full shadow-lg group-hover:bg-blue-600 group-hover:scale-110 transition-all z-20">
+                        <i data-lucide="arrow-right" class="w-5 h-5 -rotate-45 group-hover:rotate-0 transition-transform duration-500"></i>
+                    </div>
+                    <div class="mb-4">
+                        <p class="text-blue-500 font-bold text-xs uppercase tracking-widest mb-1">${bike.brand}</p>
+                        <h3 class="text-2xl font-black text-slate-800 leading-tight group-hover:text-blue-700 transition-colors">${bike.model}</h3>
+                        <p class="text-slate-400 text-sm mt-1 font-medium">${bike.category}</p>
+                    </div>
+                    <div class="mt-auto pt-6 border-t border-slate-100 flex items-center justify-between">
+                        <div class="flex flex-col">
+                            <span class="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Precio Contado</span>
+                            <span class="text-xl font-black text-slate-900">${formatPrice(bike.price)}</span>
+                        </div>
+                        <div class="flex items-center gap-1 text-green-600 text-xs font-bold bg-green-50 px-2 py-1 rounded">
+                            <i data-lucide="check" class="w-3 h-3"></i> Disponible
+                        </div>
+                    </div>
+                </div>
+            `;
+            gridContainer.appendChild(card);
+        });
+
+        // --- MODAL LOGIC ---
+        const modal = document.getElementById('modal-container');
+        
+        function openModal(id) {
+            const bike = motorcycles.find(b => b.id === id);
+            if (!bike) return;
+
+            // Populate Modal Data
+            document.getElementById('modal-img').src = bike.image;
+            document.getElementById('modal-brand').innerText = bike.brand;
+            document.getElementById('modal-brand-mobile').innerText = bike.brand;
+            document.getElementById('modal-model').innerText = bike.model;
+            document.getElementById('modal-model-mobile').innerText = bike.model;
+            document.getElementById('modal-category').innerText = bike.category;
+            document.getElementById('modal-price').innerText = formatPrice(bike.price);
+
+            // Populate Features
+            const featuresList = document.getElementById('modal-features');
+            featuresList.innerHTML = '';
+            bike.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.className = "flex items-start gap-3 text-slate-600 text-sm leading-relaxed group";
+                li.innerHTML = `<div class="mt-1.5 min-w-[6px] h-[6px] rounded-full bg-slate-300 group-hover:bg-blue-500 transition-colors"></div> ${feature}`;
+                featuresList.appendChild(li);
+            });
+
+            // Update WhatsApp Link
+            const waMsg = `Hola! Vi la ${bike.brand} ${bike.model} en la web y me interesa conocer la financiación.`;
+            const phone = "5491112345678";
+            document.getElementById('modal-whatsapp-btn').href = `https://wa.me/${phone}?text=${encodeURIComponent(waMsg)}`;
+
+            // Show Modal
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto'; // Restore scrolling
+        }
+
+        // --- UI INTERACTION ---
+        
+        // Header Scroll Effect
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.remove('bg-transparent', 'py-4');
+                header.classList.add('bg-slate-900/95', 'backdrop-blur-md', 'shadow-lg', 'py-2');
+            } else {
+                header.classList.add('bg-transparent', 'py-4');
+                header.classList.remove('bg-slate-900/95', 'backdrop-blur-md', 'shadow-lg', 'py-2');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+            });
+        });
+
+        // Initialize Icons
+        lucide.createIcons();
+
+    </script>
+</body>
+</html>
