@@ -8,15 +8,25 @@
 		gtag('js', new Date());
 		gtag('config', 'G-088S66GDB5');
 	</script>
+	<!-- Microsoft Clarity -->
+	<script type="text/javascript">
+	    (function(c,l,a,r,i,t,y){
+	        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+	        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+	        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+	    })(window, document, "clarity", "script", "znkrve4cjm");
+	</script>
 	<meta charset="UTF-8">
+	<meta name="google-site-verification" content="69UO16q3r1BCKdczGRMR2vhTmu5B0h66Dp2PeHolIrk" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="RUNIK: Consultoría IT de alta gama. Desarrollamos soluciones a medida en ingeniería digital, inteligencia de datos y automatización de procesos para escalar su negocio.">
-	<title>RUNIK | Consultoría IT de Alta Gama</title>
+	<meta name="description" content="RUNIK diseña webs a medida con disponibilidad, cotizador y reserva directa para glampings, cabañas y complejos turísticos. Menos WhatsApp repetido, menos comisiones.">
+	<title>RUNIK | Webs con reservas directas para glampings y cabañas</title>
 	<link rel="canonical" href="https://www.runik.studio/index.html">
 	<link rel="icon" type="image/x-icon" href="favicon.ico">
 	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="./dist/output.css" rel="stylesheet">
+	<link href="./css/home.css" rel="stylesheet">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500;600&family=Major+Mono+Display&display=swap" rel="stylesheet">
 	<script>
@@ -32,23 +42,24 @@
 	<header class="bg-dark-bg/80 dark:bg-dark-bg/80 backdrop-blur-sm text-white sticky top-0 z-50 shadow-lg">
 		<div class="container mx-auto flex justify-between items-center p-5 px-6">
 			<h1 class="text-4xl tracking-widest logo-font">Runik</h1>
-			
+
 			<div class="flex items-center space-x-4 md:space-x-10">
-				
+
 				<nav class="hidden md:flex space-x-10 text-sm uppercase tracking-wider">
-					<a href="#soluciones" class="hover:text-brand-gold transition-colors duration-300">Soluciones</a>
-					<a href="#proceso" class="hover:text-brand-gold transition-colors duration-300">Proceso</a>
-					<a href="#nosotros" class="hover:text-brand-gold transition-colors duration-300">Nosotros</a>
+					<a href="#incluye" class="hover:text-brand-gold transition-colors duration-300">Qué incluye</a>
+					<a href="#caso" class="hover:text-brand-gold transition-colors duration-300">Caso real</a>
+					<a href="#calculadora" class="hover:text-brand-gold transition-colors duration-300">Calculadora</a>
+					<a href="#formas-de-pago" class="hover:text-brand-gold transition-colors duration-300">Formas de pago</a>
 					<a href="./blog.html" class="hover:text-brand-gold transition-colors duration-300">Blog</a>
 					<a href="#contacto" class="hover:text-brand-gold transition-colors duration-300">Contacto</a>
 				</nav>
 
 				<button id="theme-toggle" type="button" class="text-gray-400 hover:text-white focus:outline-none p-2 rounded-lg">
-					<span class="sr-only">Toggle dark mode</span>
+					<span class="sr-only">Cambiar modo claro u oscuro</span>
 					<svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 					<svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm-.707 10.607a1 1 0 011.414 0l.707-.707a1 1 0 111.414 1.414l-.707.707a1 1 0 01-1.414 0zM2 11a1 1 0 100-2H1a1 1 0 100 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
 				</button>
-				
+
 				<button id="mobile-menu-button" type="button" class="md:hidden text-gray-400 hover:text-white focus:outline-none p-2 rounded-lg">
 					<span class="sr-only">Abrir menú principal</span>
 					<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -60,9 +71,10 @@
 
 		<div id="mobile-menu" class="hidden md:hidden">
 			<div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col items-center border-t border-gray-700">
-				<a href="#soluciones" class="text-gray-300 hover:text-brand-gold block px-3 py-2 rounded-md text-base font-medium">Soluciones</a>
-				<a href="#proceso" class="text-gray-300 hover:text-brand-gold block px-3 py-2 rounded-md text-base font-medium">Proceso</a>
-				<a href="#nosotros" class="text-gray-300 hover:text-brand-gold block px-3 py-2 rounded-md text-base font-medium">Nosotros</a>
+				<a href="#incluye" class="text-gray-300 hover:text-brand-gold block px-3 py-2 rounded-md text-base font-medium">Qué incluye</a>
+				<a href="#caso" class="text-gray-300 hover:text-brand-gold block px-3 py-2 rounded-md text-base font-medium">Caso real</a>
+				<a href="#calculadora" class="text-gray-300 hover:text-brand-gold block px-3 py-2 rounded-md text-base font-medium">Calculadora</a>
+				<a href="#formas-de-pago" class="text-gray-300 hover:text-brand-gold block px-3 py-2 rounded-md text-base font-medium">Formas de pago</a>
 				<a href="./blog.html" class="text-gray-300 hover:text-brand-gold block px-3 py-2 rounded-md text-base font-medium">Blog</a>
 				<a href="#contacto" class="text-gray-300 hover:text-brand-gold block px-3 py-2 rounded-md text-base font-medium">Contacto</a>
 			</div>
@@ -70,116 +82,494 @@
 	</header>
 
 	<main>
-		<section class="bg-dark-bg text-white text-center py-28 md:py-48 relative overflow-hidden">
+		<!-- ============ HERO ============ -->
+		<section class="rk-hero">
 			<div class="hero-runic-bg"></div>
-			<div class="container mx-auto px-6 relative z-10">
-				<h2 class="text-3xl sm:text-4xl md:text-6xl font-light brand-heading uppercase mb-6" data-aos="fade-down">Ingeniería Digital a Medida</h2>
-				<p class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-10" data-aos="fade-up" data-aos-delay="200">Desarrollamos soluciones tecnológicas que no solo funcionan, sino que escalan su negocio y definen su liderazgo en el mercado.</p>
-				<div class="flex flex-col sm:flex-row gap-4 justify-center items-center" data-aos="fade-up" data-aos-delay="400">
-					<a href="#soluciones" class="bg-brand-gold text-dark-bg font-semibold py-3 px-10 rounded-sm hover:bg-yellow-500 transition duration-300 uppercase text-sm tracking-wider">Nuestras Soluciones</a>
-					<a href="https://api.whatsapp.com/send/?phone=5493585328363&text=Hola!%20Mi%20nombre%20es...%20de%20la%20empresa...%20y%20quiero%20hacer%20una%20auditoria%20gratuita%20de%20mi%20web%20actual" target="_blank" rel="noopener noreferrer" class="border-2 border-brand-gold text-brand-gold font-semibold py-3 px-10 rounded-sm hover:bg-brand-gold hover:text-dark-bg transition duration-300 uppercase text-sm tracking-wider">
-						Solicitar Auditoría Gratuita
-					</a>
+			<div class="rk-wrap rk-hero-grid">
+				<div data-aos="fade-right">
+					<span class="rk-badge"><b>Nuevo</b> Webs con reservas para glampings y cabañas</span>
+					<h2>Tu alojamiento reservando <em>solo</em>, las 24 horas</h2>
+					<p class="sub">Diseñamos la web de tu complejo con disponibilidad, cotizador y reserva directa. Vos dejás de contestar lo mismo por WhatsApp todo el día y cada reserva directa entra sin comisión.</p>
+					<div class="rk-ctas">
+						<a class="rk-btn solid" href="https://api.whatsapp.com/send/?phone=5493585328363&text=Hola!%20Tengo%20un%20alojamiento%20y%20quiero%20una%20auditor%C3%ADa%20gratuita%20de%20mi%20web" target="_blank" rel="noopener noreferrer">Pedir auditoría gratuita</a>
+						<a class="rk-btn ghost" href="#caso">Ver un caso real</a>
+					</div>
+					<p class="rk-micro"><span>ᚱ</span> Hecha a medida por nuestro equipo. Sin plantillas, sin configurar nada vos.</p>
+				</div>
+
+				<div class="rk-mock" data-aos="fade-left" data-aos-delay="150" aria-hidden="true">
+					<div class="rk-browser">
+						<div class="rk-browser-bar"><i></i><i></i><i></i><span>tucomplejo.com/reservar</span></div>
+						<div class="rk-browser-body">
+							<h5>Planificá tu escapada</h5>
+							<small>Diciembre · Domo del Bosque · 2 personas</small>
+							<div class="rk-cal">
+								<div class="h">D</div><div class="h">L</div><div class="h">M</div><div class="h">M</div><div class="h">J</div><div class="h">V</div><div class="h">S</div>
+								<div class="e"></div><div class="e"></div><div>1</div><div>2</div><div>3</div><div class="w">4</div><div class="x">5</div>
+								<div class="x">6</div><div>7</div><div>8</div><div>9</div><div>10</div><div class="s">11</div><div class="s">12</div>
+								<div class="s">13</div><div>14</div><div>15</div><div>16</div><div>17</div><div class="x">18</div><div class="x">19</div>
+								<div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div class="w">25</div><div class="x">26</div>
+							</div>
+							<div class="rk-total">
+								<div>2 noches · 11 al 13 dic<br><strong>Tarifa calculada al instante</strong></div>
+								<span class="rk-btn solid">Reservar</span>
+							</div>
+						</div>
+					</div>
+					<div class="rk-float two"><span class="dot">ᚱ</span><div><b>Cotización enviada</b>02:14 hs · sin intervención</div></div>
+					<div class="rk-float one"><span class="dot">%</span><div><b>Nueva reserva directa</b>0% de comisión</div></div>
 				</div>
 			</div>
 		</section>
 
-		<section id="soluciones" class="py-24 md:py-32 bg-gray-100 dark:bg-dark-bg/50">
-			<div class="container mx-auto px-6">
-				<div class="text-center mb-20" data-aos="fade-up">
-					<h3 class="text-2xl sm:text-3xl md:text-4xl font-light brand-heading uppercase mb-3">Nuestras Soluciones</h3>
-					<div class="w-24 h-px bg-gray-800 dark:bg-gray-200 mx-auto"></div>
+		<!-- ============ DOLORES ============ -->
+		<section class="rk-section">
+			<div class="rk-wrap">
+				<div class="rk-center" data-aos="fade-up">
+					<span class="rk-eyebrow">¿Te suena?</span>
+					<h3 class="rk-title">Tenés un alojamiento lindo.<br><em>Reservar no debería ser un trámite.</em></h3>
 				</div>
-				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-					<div class="service-card bg-light-bg dark:bg-dark-card p-8 rounded-lg border border-gray-200 dark:border-gray-800 text-center flex flex-col" data-aos="fade-up" data-aos-delay="100">
-						<div class="mb-5">
-							<svg class="rune-icon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M12 4v16" /></svg>
-						</div>
-						<h4 class="text-2xl font-medium mb-3 brand-heading">PRESENCIA DIGITAL</h4>
-						<p class="text-gray-600 dark:text-gray-400 mb-6 flex-grow">Diseñamos y construimos plataformas digitales de alto impacto, optimizadas para convertir prospectos de alto valor. Integramos IA y analítica avanzada para maximizar cada interacción.</p>
-						<a href="./pages.html" class="font-semibold text-gray-800 dark:text-white hover:text-brand-gold dark:hover:text-brand-gold group mt-auto">
-							Saber más <span class="group-hover:ml-2 transition-all duration-300">&rarr;</span>
-						</a>
+				<div class="rk-grid-3" style="margin-top:3.5rem">
+					<div class="rk-pain" data-aos="fade-up" data-aos-delay="100">
+						<h4>El WhatsApp no para</h4>
+						<p>"¿Tenés lugar el finde?", "¿Cuánto sale para 4?", "¿Aceptan mascotas?". Las mismas preguntas, a toda hora, y si tardás en contestar el huésped reserva en otro lado.</p>
 					</div>
-					<div class="service-card bg-light-bg dark:bg-dark-card p-8 rounded-lg border border-gray-200 dark:border-gray-800 text-center flex flex-col" data-aos="fade-up" data-aos-delay="200">
-						<div class="mb-5">
-							<svg class="rune-icon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9-9 9-9-9zM12 21V3" /></svg>
-						</div>
-						<h4 class="text-2xl font-medium mb-3 brand-heading">INTELIGENCIA DE DATOS</h4>
-						<p class="text-gray-600 dark:text-gray-400 mb-6 flex-grow">Transformamos datos crudos en inteligencia accionable. Mediante web scraping avanzado y análisis predictivo, revelamos patrones de mercado y oportunidades ocultas para darle una ventaja competitiva decisiva.</p>
-						<a href="./data.html" class="font-semibold text-gray-800 dark:text-white hover:text-brand-gold dark:hover:text-brand-gold group mt-auto">
-							Saber más <span class="group-hover:ml-2 transition-all duration-300">&rarr;</span>
-						</a>
+					<div class="rk-pain" data-aos="fade-up" data-aos-delay="200">
+						<h4>Las plataformas se quedan una parte</h4>
+						<p>Booking y Airbnb te traen gente, pero cobran comisión por cada reserva, incluso la del huésped que ya te conocía y vuelve.</p>
 					</div>
-					<div class="service-card bg-light-bg dark:bg-dark-card p-8 rounded-lg border border-gray-200 dark:border-gray-800 text-center flex flex-col" data-aos="fade-up" data-aos-delay="300">
-						<div class="mb-5">
-							<svg class="rune-icon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2v10l-6 6M12 2v10l6 6" /></svg>
-						</div>
-						<h4 class="text-2xl font-medium mb-3 brand-heading">PROCESOS AUTOMATIZADOS</h4>
-						<p class="text-gray-600 dark:text-gray-400 mb-6 flex-grow">Diseñamos e implementamos sistemas de automatización a medida que optimizan sus flujos de trabajo. Desde scripts de gestión hasta IA, liberamos el potencial de su equipo para que se enfoque en el crecimiento.</p>
-						<a href="./auto.html" class="font-semibold text-gray-800 dark:text-white hover:text-brand-gold dark:hover:text-brand-gold group mt-auto">
-							Saber más <span class="group-hover:ml-2 transition-all duration-300">&rarr;</span>
-						</a>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<section id="proceso" class="py-24 md:py-32 bg-light-bg dark:bg-dark-bg">
-			<div class="container mx-auto px-6">
-				<div class="text-center mb-20" data-aos="fade-up">
-					<h3 class="text-3xl md:text-4xl font-light brand-heading uppercase mb-3">Nuestro Proceso</h3>
-					<p class="text-lg text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">Un enfoque metódico para garantizar resultados excepcionales.</p>
-				</div>
-				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 text-center">
-					<div class="p-6" data-aos="fade-up" data-aos-delay="100">
-						<div class="text-4xl font-bold text-brand-gold mb-4">01</div>
-						<h4 class="text-xl font-semibold mb-2 uppercase tracking-widest">Descubrimiento</h4>
-						<p class="text-gray-600 dark:text-gray-400">Analizamos a fondo sus objetivos y desafíos para definir una estrategia clara y precisa.</p>
-					</div>
-					<div class="p-6" data-aos="fade-up" data-aos-delay="200">
-						<div class="text-4xl font-bold text-brand-gold mb-4">02</div>
-						<h4 class="text-xl font-semibold mb-2 uppercase tracking-widest">Diseño</h4>
-						<p class="text-gray-600 dark:text-gray-400">Creamos prototipos y arquitecturas de sistemas centrados en la experiencia de usuario y la escalabilidad.</p>
-					</div>
-					<div class="p-6" data-aos="fade-up" data-aos-delay="300">
-						<div class="text-4xl font-bold text-brand-gold mb-4">03</div>
-						<h4 class="text-xl font-semibold mb-2 uppercase tracking-widest">Desarrollo</h4>
-						<p class="text-gray-600 dark:text-gray-400">Nuestro equipo de ingeniería construye la solución con código limpio, eficiente y robusto.</p>
-					</div>
-					<div class="p-6" data-aos="fade-up" data-aos-delay="400">
-						<div class="text-4xl font-bold text-brand-gold mb-4">04</div>
-						<h4 class="text-xl font-semibold mb-2 uppercase tracking-widest">Despliegue</h4>
-						<p class="text-gray-600 dark:text-gray-400">Lanzamos la solución y ofrecemos soporte continuo para garantizar su rendimiento y evolución.</p>
+					<div class="rk-pain" data-aos="fade-up" data-aos-delay="300">
+						<h4>Tu web no reserva</h4>
+						<p>O no tenés web, o es un folleto con fotos y un botón de WhatsApp. El huésped no ve disponibilidad ni precio, y tiene que preguntarte todo.</p>
 					</div>
 				</div>
 			</div>
 		</section>
 
-		<section id="nosotros" class="py-24 md:py-32 bg-gray-100 dark:bg-dark-bg/50">
-			<div class="container mx-auto px-6 text-center max-w-4xl" data-aos="fade-up">
-				<h3 class="text-2xl sm:text-3xl md:text-4xl font-light brand-heading uppercase mb-6">La Fusión de Estrategia y Código</h3>
-				<p class="text-gray-700 dark:text-gray-300 text-lg leading-relaxed">En RUNIK, fusionamos la maestría técnica con una visión estratégica. No solo construimos software; diseñamos los pilares digitales que sostiene el crecimiento de nuestros socios. Trabajamos con un número selecto de clientes para garantizar la máxima dedicación y resultados extraordinarios.</p>
+		<!-- ============ QUÉ INCLUYE ============ -->
+		<section id="incluye" class="rk-section alt">
+			<div class="rk-wrap">
+				<div class="rk-center" data-aos="fade-up">
+					<span class="rk-eyebrow">Qué incluye</span>
+					<h3 class="rk-title">Todo lo que tu complejo necesita para <em>vender directo</em></h3>
+					<p class="rk-lead">No es una plantilla que configurás vos. Lo armamos nosotros, con la estética de tu lugar, y te lo entregamos funcionando.</p>
+				</div>
+				<div class="rk-grid-3" style="margin-top:3.5rem">
+					<div class="rk-card" data-aos="fade-up" data-aos-delay="100">
+						<svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M12 4v16"/></svg>
+						<h4>Web de marca a medida</h4>
+						<p>Un glamping vende una experiencia. Diseñamos tu web para que se vea como tu lugar, rápida y pensada para el celular.</p>
+					</div>
+					<div class="rk-card" data-aos="fade-up" data-aos-delay="200">
+						<svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1"/><path stroke-linecap="round" d="M4 10h16M9 3v4M15 3v4"/></svg>
+						<h4>Disponibilidad y reservas</h4>
+						<p>El huésped ve qué fechas están libres, elige y reserva desde tu web. Sin idas y vueltas.</p>
+					</div>
+					<div class="rk-card" data-aos="fade-up" data-aos-delay="300">
+						<svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9-9 9-9-9zM12 21V3"/></svg>
+						<h4>Cotizador automático</h4>
+						<p>Fechas, cantidad de personas, tipo de estadía y forma de pago: el precio sale solo, con tus tarifas y promociones.</p>
+					</div>
+					<div class="rk-card" data-aos="fade-up" data-aos-delay="100">
+						<svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 18l1.5-4A7 7 0 1112 19a7 7 0 01-3.5-1L5 18z"/></svg>
+						<h4>WhatsApp para lo personal</h4>
+						<p>Lo repetitivo lo resuelve la web. Las charlas que importan las seguís teniendo vos con tus huéspedes.</p>
+					</div>
+					<div class="rk-card" data-aos="fade-up" data-aos-delay="200">
+						<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path stroke-linecap="round" d="M20 20l-4.5-4.5"/></svg>
+						<h4>Visible en Google y en la IA</h4>
+						<p>Preparamos tu web para que aparezca cuando alguien busca dónde dormir en tu zona, en Google y en asistentes como ChatGPT.</p>
+					</div>
+					<div class="rk-card" data-aos="fade-up" data-aos-delay="300">
+						<svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2v10l-6 6M12 2v10l6 6"/></svg>
+						<h4>Métricas que entendés</h4>
+						<p>Cuánta gente entra, de dónde viene y dónde se va. Te lo contamos en simple para decidir mejor.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ LAS RUNAS DE TU ALOJAMIENTO (interactiva con scroll) ============ -->
+		<section id="runas" class="rk-runes" aria-label="Las runas de tu alojamiento">
+			<div class="rk-runes-stage">
+				<div class="rk-runes-copy">
+					<span class="rk-eyebrow">El poder de Runik</span>
+					<h3 class="rk-title">Cuatro runas para <em>potenciar tu lugar</em></h3>
+					<div class="rk-steps">
+						<div class="rk-step" data-step="0">
+							<h4>Administrar se vuelve simple <small>Runa 1</small></h4>
+							<p>Disponibilidad, tarifas y reservas ordenadas en un solo lugar. Menos cuaderno, menos planillas y menos "después lo anoto".</p>
+						</div>
+						<div class="rk-step" data-step="1">
+							<h4>Ganás más con menos trabajo duro <small>Runa 2</small></h4>
+							<p>Cada reserva directa entra sin comisión y dejás de pasar horas contestando lo mismo. Tu tiempo vuelve a ser tuyo.</p>
+						</div>
+						<div class="rk-step" data-step="2">
+							<h4>Sos dueño de contar la historia de tu lugar <small>Runa 3</small></h4>
+							<p>Tu web, tu dominio, tus fotos y tus palabras. No sos una ficha más en un listado: contás tu lugar como vos querés.</p>
+						</div>
+						<div class="rk-step" data-step="3">
+							<h4>Recibís a cada viajero, aunque no estés <small>Runa 4</small></h4>
+							<p>Fechas, precios, cómo llegar y qué traer, a toda hora. El huésped se informa y reserva solo, y llega sabiendo todo.</p>
+						</div>
+						<div class="rk-runes-final">
+							<p>La tecnología la ponen las runas.<br><em>La calidez de tu lugar sigue siendo tuya.</em></p>
+							<a class="rk-btn solid" href="https://api.whatsapp.com/send/?phone=5493585328363&text=Hola!%20Tengo%20un%20alojamiento%20y%20quiero%20una%20auditor%C3%ADa%20gratuita%20de%20mi%20web" target="_blank" rel="noopener noreferrer">Quiero potenciar mi alojamiento</a>
+						</div>
+					</div>
+					<div class="rk-tabs" role="group" aria-label="Activar runas">
+						<button type="button" data-go="0">Administrar</button>
+						<button type="button" data-go="1">Ganar más</button>
+						<button type="button" data-go="2">Tu historia</button>
+						<button type="button" data-go="3">Bienvenida</button>
+					</div>
+					<p class="rk-hint" aria-hidden="true"><span>&#8595;</span> Deslizá hacia abajo o tocá una runa</p>
+				</div>
+
+				<div class="rk-scene" aria-hidden="true">
+					<svg class="rk-world" viewBox="0 0 600 470">
+						<defs>
+							<radialGradient id="rkWin" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFC966" stop-opacity=".75"/><stop offset="1" stop-color="#FFC966" stop-opacity="0"/></radialGradient>
+							<radialGradient id="rkRing" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="#D4AF37" stop-opacity="0"/><stop offset=".8" stop-color="#D4AF37" stop-opacity=".22"/><stop offset="1" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+							<linearGradient id="rkDome" x1="0" x2="1"><stop offset="0" stop-color="#4A4740"/><stop offset=".55" stop-color="#2E2C28"/><stop offset="1" stop-color="#1B1A17"/></linearGradient>
+							<filter id="rkGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+						</defs>
+						<!-- estrellas -->
+						<g fill="#D4AF37" opacity=".5"><circle cx="70" cy="60" r="1.2"/><circle cx="160" cy="28" r="1"/><circle cx="420" cy="40" r="1.3"/><circle cx="530" cy="90" r="1"/><circle cx="300" cy="18" r="1"/><circle cx="560" cy="30" r="1.1"/></g>
+						<!-- anillo de luz que crece con cada runa -->
+						<ellipse class="rk-glow-ring" cx="300" cy="320" rx="290" ry="145" fill="url(#rkRing)"/>
+						<!-- base isométrica -->
+						<polygon points="60,320 300,440 300,458 60,338" fill="#171614"/>
+						<polygon points="300,440 540,320 540,338 300,458" fill="#0F0E0D"/>
+						<polygon points="300,200 540,320 300,440 60,320" fill="#22211D"/>
+						<polygon points="300,200 540,320 300,440 60,320" fill="none" stroke="#D4AF37" stroke-opacity=".35"/>
+						<!-- sendero -->
+						<path d="M232 344 L300 378 L330 393" stroke="#3A372F" stroke-width="10" stroke-linecap="round" fill="none"/>
+
+						<!-- pino izquierdo -->
+						<g transform="translate(108 318)">
+							<rect x="-4" y="-14" width="8" height="18" fill="#3B2C1E"/>
+							<ellipse cx="0" cy="4" rx="26" ry="10" fill="#000" opacity=".35"/>
+							<polygon points="0,-150 -30,-88 30,-88" fill="#1E3326"/><polygon points="0,-150 0,-88 30,-88" fill="#162619"/>
+							<polygon points="0,-118 -38,-50 38,-50" fill="#1E3326"/><polygon points="0,-118 0,-50 38,-50" fill="#162619"/>
+							<polygon points="0,-82 -46,-12 46,-12" fill="#1E3326"/><polygon points="0,-82 0,-12 46,-12" fill="#162619"/>
+						</g>
+
+						<!-- capa trasera de runas (detrás del domo, la cabaña y los pinos) -->
+						<g id="rkBack">
+						<g class="rk-rune" data-rune="0" transform="translate(300 226) scale(1.18)">
+							<line class="guide" x1="0" y1="0" x2="0" y2="-440"/>
+							<ellipse class="land" cx="0" cy="0" rx="26" ry="11"/>
+							<ellipse class="shadow" cx="1" cy="1" rx="16" ry="6"/>
+							<g class="crystal">
+								<polygon points="0,0 -17,-18 -3,-13" fill="#2F2C27"/>
+								<polygon points="0,0 -3,-13 19,-18" fill="#191815"/>
+								<polygon points="-17,-18 -3,-13 -3,-96 -17,-90" fill="#3D3A33"/>
+								<polygon points="-3,-13 19,-18 19,-90 -3,-96" fill="#23211D"/>
+								<polygon points="-17,-90 -3,-96 3,-122" fill="#4B473F"/>
+								<polygon points="-3,-96 19,-90 3,-122" fill="#2D2B26"/>
+								<path class="edge" d="M0 0 L-17 -18 L-17 -90 L3 -122 L19 -90 L19 -18 Z M-3 -13 L-3 -96 L3 -122 M-17 -18 L-3 -13 L19 -18 M-17 -90 L-3 -96 L19 -90"/>
+								<path class="marks" d="M-12 -30 V-40 M-12 -36 L-7 -33 M-12 -50 L-8 -56 L-12 -62 M-12 -72 V-80 M-12 -76 L-7 -79"/>
+								<g transform="translate(-1.5 -68) skewY(-13) scale(.92)"><path class="icon" d="M4 5 H20 V20 H4 Z M4 9.5 H20 M8.5 2.5 V7 M15.5 2.5 V7 M8 14.5 L11 17.5 L16.5 12"/></g>
+							</g>
+						</g>
+						</g>
+
+						<!-- domo -->
+						<g>
+							<ellipse cx="222" cy="318" rx="84" ry="30" fill="#000" opacity=".35"/>
+							<path d="M140 304 A82 82 0 0 1 304 304 A82 32 0 0 1 140 304 Z" fill="url(#rkDome)"/>
+							<path d="M140 304 A82 32 0 0 0 304 304" fill="none" stroke="#D4AF37" stroke-opacity=".5"/>
+							<path d="M150 266 A82 30 0 0 0 294 266 M170 236 A60 22 0 0 0 274 236 M222 222 L222 336 M176 244 L160 330 M268 244 L284 330" fill="none" stroke="#D4AF37" stroke-opacity=".22"/>
+							<circle cx="222" cy="286" r="34" fill="url(#rkWin)" class="rk-flicker"/>
+							<path d="M206 334 L206 304 A16 16 0 0 1 238 304 L238 334 Z" fill="#FFC966" class="rk-flicker"/>
+							<path d="M206 334 L206 304 A16 16 0 0 1 238 304 L238 334" fill="none" stroke="#7A5A1E" stroke-width="2"/>
+							<path d="M222 288 L222 334 M206 312 L238 312" stroke="#7A5A1E" stroke-width="1.5"/>
+						</g>
+
+						<!-- cabaña -->
+						<g>
+							<polygon points="320,312 390,347 480,302 410,267" fill="#000" opacity=".3"/>
+							<polygon points="320,310 390,345 390,285 320,250" fill="#2B2925"/>
+							<polygon points="390,345 470,305 470,245 390,285" fill="#1E1D1A"/>
+							<polygon points="320,250 400,210 470,245 390,285" fill="#262420"/>
+							<polygon points="320,250 400,210 435,182 355,222" fill="#3A3730"/>
+							<polygon points="390,285 470,245 435,182 355,222" fill="#2F2C26"/>
+							<polygon points="320,250 390,285 355,222" fill="#2B2925"/>
+							<path d="M320 250 L355 222 L390 285 M355 222 L435 182 L470 245" fill="none" stroke="#D4AF37" stroke-opacity=".45"/>
+							<!-- ventana del frente (cálida) -->
+							<circle cx="355" cy="272" r="30" fill="url(#rkWin)" class="rk-flicker"/>
+							<polygon points="343,268 367,280 367,262 343,250" fill="#FFC966" class="rk-flicker"/>
+							<path d="M355 256 L355 274 M343 259 L367 271" stroke="#7A5A1E" stroke-width="1.5"/>
+							<!-- puerta -->
+							<polygon points="412,334 430,325 430,293 412,302" fill="#3B2C1E"/>
+							<polygon points="446,317 460,310 460,290 446,297" fill="#FFC966" opacity=".9" class="rk-flicker"/>
+						</g>
+
+						<!-- pino derecho -->
+						<g transform="translate(512 322)">
+							<rect x="-4" y="-14" width="8" height="18" fill="#3B2C1E"/>
+							<ellipse cx="0" cy="4" rx="26" ry="10" fill="#000" opacity=".35"/>
+							<polygon points="0,-160 -30,-96 30,-96" fill="#1E3326"/><polygon points="0,-160 0,-96 30,-96" fill="#162619"/>
+							<polygon points="0,-126 -38,-56 38,-56" fill="#1E3326"/><polygon points="0,-126 0,-56 38,-56" fill="#162619"/>
+							<polygon points="0,-88 -46,-14 46,-14" fill="#1E3326"/><polygon points="0,-88 0,-14 46,-14" fill="#162619"/>
+						</g>
+						<!-- capa delantera de runas -->
+						<g id="rkFront">
+						<g class="rk-rune" data-rune="1" transform="translate(160 362) scale(1.18)">
+							<line class="guide" x1="0" y1="0" x2="0" y2="-440"/>
+							<ellipse class="land" cx="0" cy="0" rx="26" ry="11"/>
+							<ellipse class="shadow" cx="1" cy="1" rx="16" ry="6"/>
+							<g class="crystal">
+								<polygon points="0,0 -17,-18 -3,-13" fill="#2F2C27"/>
+								<polygon points="0,0 -3,-13 19,-18" fill="#191815"/>
+								<polygon points="-17,-18 -3,-13 -3,-96 -17,-90" fill="#3D3A33"/>
+								<polygon points="-3,-13 19,-18 19,-90 -3,-96" fill="#23211D"/>
+								<polygon points="-17,-90 -3,-96 3,-122" fill="#4B473F"/>
+								<polygon points="-3,-96 19,-90 3,-122" fill="#2D2B26"/>
+								<path class="edge" d="M0 0 L-17 -18 L-17 -90 L3 -122 L19 -90 L19 -18 Z M-3 -13 L-3 -96 L3 -122 M-17 -18 L-3 -13 L19 -18 M-17 -90 L-3 -96 L19 -90"/>
+								<path class="marks" d="M-12 -30 V-40 M-12 -36 L-7 -33 M-12 -50 L-8 -56 L-12 -62 M-12 -72 V-80 M-12 -76 L-7 -79"/>
+								<g transform="translate(-1.5 -68) skewY(-13) scale(.92)"><path class="icon" d="M3 20 L9 13 L13 16.5 L20 7 M14.5 7 H20 V12.5"/></g>
+							</g>
+						</g>
+						<g class="rk-rune" data-rune="2" transform="translate(440 360) scale(1.18)">
+							<line class="guide" x1="0" y1="0" x2="0" y2="-440"/>
+							<ellipse class="land" cx="0" cy="0" rx="26" ry="11"/>
+							<ellipse class="shadow" cx="1" cy="1" rx="16" ry="6"/>
+							<g class="crystal">
+								<polygon points="0,0 -17,-18 -3,-13" fill="#2F2C27"/>
+								<polygon points="0,0 -3,-13 19,-18" fill="#191815"/>
+								<polygon points="-17,-18 -3,-13 -3,-96 -17,-90" fill="#3D3A33"/>
+								<polygon points="-3,-13 19,-18 19,-90 -3,-96" fill="#23211D"/>
+								<polygon points="-17,-90 -3,-96 3,-122" fill="#4B473F"/>
+								<polygon points="-3,-96 19,-90 3,-122" fill="#2D2B26"/>
+								<path class="edge" d="M0 0 L-17 -18 L-17 -90 L3 -122 L19 -90 L19 -18 Z M-3 -13 L-3 -96 L3 -122 M-17 -18 L-3 -13 L19 -18 M-17 -90 L-3 -96 L19 -90"/>
+								<path class="marks" d="M-12 -30 V-40 M-12 -36 L-7 -33 M-12 -50 L-8 -56 L-12 -62 M-12 -72 V-80 M-12 -76 L-7 -79"/>
+								<g transform="translate(-1.5 -68) skewY(-13) scale(.92)"><path class="icon" d="M12 6.5 L3.5 3.5 V18 L12 21 L20.5 18 V3.5 Z M12 6.5 V21 M6.5 8.5 L9.5 9.5 M14.5 9.5 L17.5 8.5"/></g>
+							</g>
+						</g>
+						<g class="rk-rune" data-rune="3" transform="translate(300 414) scale(1.18)">
+							<line class="guide" x1="0" y1="0" x2="0" y2="-440"/>
+							<ellipse class="land" cx="0" cy="0" rx="26" ry="11"/>
+							<ellipse class="shadow" cx="1" cy="1" rx="16" ry="6"/>
+							<g class="crystal">
+								<polygon points="0,0 -17,-18 -3,-13" fill="#2F2C27"/>
+								<polygon points="0,0 -3,-13 19,-18" fill="#191815"/>
+								<polygon points="-17,-18 -3,-13 -3,-96 -17,-90" fill="#3D3A33"/>
+								<polygon points="-3,-13 19,-18 19,-90 -3,-96" fill="#23211D"/>
+								<polygon points="-17,-90 -3,-96 3,-122" fill="#4B473F"/>
+								<polygon points="-3,-96 19,-90 3,-122" fill="#2D2B26"/>
+								<path class="edge" d="M0 0 L-17 -18 L-17 -90 L3 -122 L19 -90 L19 -18 Z M-3 -13 L-3 -96 L3 -122 M-17 -18 L-3 -13 L19 -18 M-17 -90 L-3 -96 L19 -90"/>
+								<path class="marks" d="M-12 -30 V-40 M-12 -36 L-7 -33 M-12 -50 L-8 -56 L-12 -62 M-12 -72 V-80 M-12 -76 L-7 -79"/>
+								<g transform="translate(-1.5 -68) skewY(-13) scale(.92)"><path class="icon" d="M6 21 V4 L14.5 2 V21 M14.5 4.5 H18.5 V21 M11.5 11.5 V13.5 M3 21 H21"/></g>
+							</g>
+						</g>
+						</g>
+					</svg>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ CASO REAL ============ -->
+		<section id="caso" class="rk-section">
+			<div class="rk-wrap rk-case">
+				<div data-aos="fade-right">
+					<span class="rk-eyebrow">Caso real</span>
+					<h3 class="rk-title">Modo Monte: <em>menos bot, más reservas claras</em></h3>
+					<p class="rk-lead">Glamping de domos en Alpa Corral, en las sierras del sur de Córdoba.</p>
+					<ul class="rk-steps-mini">
+						<li><span>El problema</span><p>Habían activado un bot de respuestas que salió caro y no ayudaba: los huéspedes igual terminaban preguntando todo.</p></li>
+						<li><span>Lo que hicimos</span><p>Primero diseñamos su web. Como ya confiaban en el trabajo, sumamos un cotizador con calendario de disponibilidad por domo.</p></li>
+						<li><span>El resultado</span><p>El huésped sabe desde el primer momento fechas, precio y qué necesita. Lo más personal se sigue hablando por WhatsApp.</p></li>
+					</ul>
+					<a class="rk-link" href="https://modomonte.com" target="_blank" rel="noopener noreferrer">Visitar modomonte.com &rarr;</a>
+				</div>
+				<div data-aos="fade-left" data-aos-delay="150">
+					<div class="rk-case-card">
+						<div class="name">Modo · Monte</div>
+						<div class="place">Glamping · Alpa Corral, Córdoba</div>
+						<ul>
+							<li>Web de marca a medida</li>
+							<li>Cotizador con calendario por domo</li>
+							<li>Tarifas, promociones y formas de pago</li>
+							<li>WhatsApp para la atención personal</li>
+						</ul>
+						<span class="url">Cliente de Runik</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ CALCULADORA ============ -->
+		<section id="calculadora" class="rk-section alt">
+			<div class="rk-wrap">
+				<div class="rk-center" data-aos="fade-up">
+					<span class="rk-eyebrow">Calculadora</span>
+					<h3 class="rk-title">¿Cuánto le dejás por año <em>a las plataformas</em>?</h3>
+					<p class="rk-lead">Mové los valores con los números de tu complejo.</p>
+				</div>
+				<div class="rk-calc" style="margin-top:3rem" data-aos="fade-up">
+					<div>
+						<div class="rk-field">
+							<label for="calc-reservas">Reservas por mes que llegan por plataformas <output id="out-reservas">12</output></label>
+							<input id="calc-reservas" type="range" min="1" max="80" value="12">
+						</div>
+						<div class="rk-field">
+							<label for="calc-valor">Valor promedio de cada reserva <output id="out-valor">$ 250.000</output></label>
+							<input id="calc-valor" type="range" min="50000" max="2000000" step="10000" value="250000">
+						</div>
+						<div class="rk-field">
+							<label for="calc-comision">Comisión de la plataforma <output id="out-comision">15%</output></label>
+							<input id="calc-comision" type="range" min="3" max="25" value="15">
+						</div>
+						<p class="rk-note">Cálculo orientativo. El porcentaje depende de cada plataforma y de tu acuerdo con ella.</p>
+					</div>
+					<div class="rk-calc-out">
+						<small>Se va en comisiones por año</small>
+						<div class="big" id="calc-total">$ 5.400.000</div>
+						<p>Cada huésped que pasa a reservar directo en tu web es plata que se queda en tu complejo. No hace falta dejar las plataformas: alcanza con que los que ya te conocen vuelvan por tu canal.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ COMPARATIVA ============ -->
+		<section class="rk-section">
+			<div class="rk-wrap">
+				<div class="rk-center" data-aos="fade-up">
+					<span class="rk-eyebrow">Por qué Runik</span>
+					<h3 class="rk-title">Plantilla vs. <em>hecho para vos</em></h3>
+				</div>
+				<div class="rk-table-wrap" style="margin-top:3rem" data-aos="fade-up">
+					<table class="rk-compare">
+						<thead>
+							<tr><th></th><th>Software de plantilla</th><th class="us">Runik</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>Diseño</td><td>El mismo modelo que usan cientos de alojamientos</td><td class="us">Diseñado con la estética de tu lugar</td></tr>
+							<tr><td>Quién lo arma</td><td>Vos, cargando todo y aprendiendo el sistema</td><td class="us">Nosotros. Te lo entregamos funcionando</td></tr>
+							<tr><td>Dominio</td><td>Muchas veces dentro del dominio del proveedor</td><td class="us">Tu propio dominio y tu marca</td></tr>
+							<tr><td>Cambios</td><td>Los hacés vos, dentro de lo que permite la plantilla</td><td class="us">Los pedís por WhatsApp y los hacemos</td></tr>
+							<tr><td>Atención</td><td>Soporte general por ticket o chat</td><td class="us">Equipo de Córdoba que conoce tu complejo</td></tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ PROCESO ============ -->
+		<section class="rk-section alt">
+			<div class="rk-wrap">
+				<div class="rk-center" data-aos="fade-up">
+					<span class="rk-eyebrow">Cómo trabajamos</span>
+					<h3 class="rk-title">De la primera charla a <em>tu primera reserva directa</em></h3>
+				</div>
+				<div class="rk-process" style="margin-top:3.5rem">
+					<div data-aos="fade-up" data-aos-delay="100"><b>01</b><h4>Auditoría gratis</h4><p>Miramos tu web y tus canales de reserva y te decimos qué mejorar, aunque no trabajes con nosotros.</p></div>
+					<div data-aos="fade-up" data-aos-delay="200"><b>02</b><h4>Diseño</h4><p>Armamos la propuesta visual con la identidad de tu alojamiento y la ajustamos con vos.</p></div>
+					<div data-aos="fade-up" data-aos-delay="300"><b>03</b><h4>Carga y pruebas</h4><p>Cargamos unidades, tarifas, promociones y formas de pago, y probamos todo antes de salir.</p></div>
+					<div data-aos="fade-up" data-aos-delay="400"><b>04</b><h4>Lanzamiento</h4><p>Publicamos tu web y te acompañamos con soporte para que siga funcionando y creciendo.</p></div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ FORMAS DE PAGO ============ -->
+		<section id="formas-de-pago" class="rk-section">
+			<div class="rk-wrap">
+				<div class="rk-center" data-aos="fade-up">
+					<span class="rk-eyebrow">Formas de pago</span>
+					<h3 class="rk-title">Elegí cómo <em>te conviene</em></h3>
+					<p class="rk-lead">El presupuesto depende de la cantidad de unidades y de lo que necesite tu complejo. Te lo pasamos después de la auditoría.</p>
+				</div>
+				<div class="rk-plans" style="margin-top:3.5rem">
+					<div class="rk-plan" data-aos="fade-up" data-aos-delay="100">
+						<h4>Pago único</h4>
+						<p>Pagás una vez y la herramienta es tuya.</p>
+						<ul>
+							<li>Web, tarifario y reservas entregados funcionando</li>
+							<li>La herramienta queda a tu nombre</li>
+							<li>Los cambios no contemplados se cotizan aparte</li>
+						</ul>
+						<a class="rk-btn ghost" href="https://api.whatsapp.com/send/?phone=5493585328363&text=Hola!%20Quiero%20un%20presupuesto%20en%20pago%20%C3%BAnico%20para%20mi%20alojamiento" target="_blank" rel="noopener noreferrer">Pedir presupuesto</a>
+					</div>
+					<div class="rk-plan featured" data-aos="fade-up" data-aos-delay="200">
+						<h4>Suscripción</h4>
+						<p>Una mensualidad y nos ocupamos de todo.</p>
+						<ul>
+							<li>Mantenimiento incluido</li>
+							<li>Cambios no planificados incluidos</li>
+							<li>Permanencia mínima de 3 meses</li>
+							<li>Si la dejás, guardamos tu sitio 3 meses por si querés volver</li>
+						</ul>
+						<a class="rk-btn solid" href="https://api.whatsapp.com/send/?phone=5493585328363&text=Hola!%20Quiero%20un%20presupuesto%20con%20suscripci%C3%B3n%20para%20mi%20alojamiento" target="_blank" rel="noopener noreferrer">Pedir presupuesto</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ OTROS SERVICIOS ============ -->
+		<section class="rk-section alt" style="padding-top:5rem;padding-bottom:5rem">
+			<div class="rk-wrap">
+				<div data-aos="fade-up" style="margin-bottom:2rem">
+					<span class="rk-eyebrow">También trabajamos con empresas</span>
+				</div>
+				<div class="rk-services" data-aos="fade-up">
+					<a class="rk-service" href="./pages.html"><div><b>Presencia digital</b><small>Webs y landing pages a medida</small></div><span>&rarr;</span></a>
+					<a class="rk-service" href="./data.html"><div><b>Inteligencia de datos</b><small>Análisis de mercado y competencia</small></div><span>&rarr;</span></a>
+					<a class="rk-service" href="./auto.html"><div><b>Procesos automatizados</b><small>Automatización e IA para tu equipo</small></div><span>&rarr;</span></a>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ FAQ ============ -->
+		<section class="rk-section">
+			<div class="rk-wrap">
+				<div class="rk-center" data-aos="fade-up" style="margin-bottom:3rem">
+					<span class="rk-eyebrow">Preguntas frecuentes</span>
+					<h3 class="rk-title">Lo que nos preguntan <em>antes de empezar</em></h3>
+				</div>
+				<div class="rk-faq" data-aos="fade-up">
+					<details><summary>¿Tengo que saber de tecnología?</summary><p>No. Nosotros armamos, cargamos y probamos todo. Vos nos pasás la información de tu complejo y nos decís qué te gusta.</p></details>
+					<details><summary>¿Tengo que dejar Booking o Airbnb?</summary><p>No. Tu web suma un canal propio para reservas directas. La idea es que los huéspedes que ya te conocen, o te encuentran en Google o en Instagram, reserven sin pasar por una comisión.</p></details>
+					<details><summary>¿Pierdo el contacto con mis huéspedes?</summary><p>Al contrario. La web responde lo repetitivo (fechas, precios, condiciones) y vos seguís hablando por WhatsApp de lo que importa. Es lo que hicimos con Modo Monte.</p></details>
+					<details><summary>¿La web queda a mi nombre?</summary><p>Con pago único, la herramienta es tuya. Con suscripción, la mantenemos nosotros mientras esté activa la mensualidad.</p></details>
+					<details><summary>¿Qué pasa si dejo la suscripción?</summary><p>La suscripción tiene una permanencia mínima de 3 meses. Si la dejás, el sitio sale de internet y lo guardamos 3 meses: si retomás el pago, lo reactivamos. Pasado ese plazo, se borra.</p></details>
+					<details><summary>¿Cuánto cuesta?</summary><p>Depende de la cantidad de unidades y de lo que necesites. Empezamos con una auditoría gratuita y después te pasamos el presupuesto en las dos formas de pago.</p></details>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ CIERRE ============ -->
+		<section class="rk-closing">
+			<div class="hero-runic-bg"></div>
+			<div class="rk-wrap" style="position:relative;z-index:1" data-aos="fade-up">
+				<h3>Que tu complejo <span class="text-brand-gold">reserve mientras descansás</span></h3>
+				<p>Empezá con una auditoría gratuita de tu web. Sin compromiso.</p>
+				<div class="rk-ctas">
+					<a class="rk-btn solid" href="https://api.whatsapp.com/send/?phone=5493585328363&text=Hola!%20Tengo%20un%20alojamiento%20y%20quiero%20una%20auditor%C3%ADa%20gratuita%20de%20mi%20web" target="_blank" rel="noopener noreferrer">Hablar por WhatsApp</a>
+					<a class="rk-btn ghost" href="mailto:contact.runik.studio@gmail.com">Escribir un mail</a>
+				</div>
 			</div>
 		</section>
 	</main>
 
-	<footer id="contacto" class="bg-dark-bg text-white py-20">
-		<div class="container mx-auto px-6 text-center relative">
-			<h1 class="text-3xl tracking-widest mb-4 logo-font" data-aos="fade-down">Runik</h1>
-			<p class="text-gray-400 mb-8" data-aos="fade-up">¿Listo para construir el futuro de su negocio?</p>
-			<a href="mailto:contact.runik.studio@gmail.com" class="bg-brand-gold text-dark-bg font-semibold py-3 px-6 md:px-10 rounded-sm hover:bg-yellow-500 transition duration-300 uppercase text-sm tracking-wider" data-aos="fade-up" data-aos-delay="100">
-				<span class="sm:hidden">Conversemos</span>
-				<span class="hidden sm:inline">Iniciemos una Conversación</span>
-			</a>
+	<footer id="contacto" class="bg-dark-bg text-white py-20 border-t border-gray-800">
+		<div class="container mx-auto px-6 text-center">
+			<h1 class="text-3xl tracking-widest mb-4 logo-font">Runik</h1>
+			<p class="text-gray-400 mb-6">Webs con reservas para alojamientos · Río Cuarto, Córdoba</p>
+			<div class="rk-foot-links text-sm text-gray-400">
+				<a href="https://wa.me/5493585328363" target="_blank" rel="noopener noreferrer" class="hover:text-brand-gold">WhatsApp +54 9 358 532-8363</a>
+				<a href="mailto:contact.runik.studio@gmail.com" class="hover:text-brand-gold">contact.runik.studio@gmail.com</a>
+				<a href="https://www.instagram.com/runik.studio/" target="_blank" rel="noopener noreferrer" class="hover:text-brand-gold">Instagram @runik.studio</a>
+			</div>
 			<div class="mt-16 border-t border-gray-800 pt-8">
-				<p class="text-gray-400 text-sm">&copy; 2025 RUNIK. Todos los derechos reservados.</p>
+				<p class="text-gray-400 text-sm">&copy; 2026 RUNIK. Todos los derechos reservados.</p>
 			</div>
 		</div>
 	</footer>
 
-	<a href="https://wa.me/+5493585328363" 
-		target="_blank" 
+	<a href="https://wa.me/+5493585328363"
+		target="_blank"
 		rel="noopener noreferrer"
 		class="fixed bottom-8 right-8 z-50 bg-brand-gold text-dark-bg w-16 h-16 rounded-full flex items-center justify-center shadow-lg transform hover:scale-110 transition-transform duration-300 ease-in-out"
 		aria-label="Contactar por WhatsApp">
@@ -187,7 +577,103 @@
 			<path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-1.14.164-.66.164-1.22.114-1.32-.05-.1-.182-.15-.38-.25z"/>
 		</svg>
 	</a>
-	
+
+	<script>
+		(function () {
+			const r = document.getElementById('calc-reservas');
+			const v = document.getElementById('calc-valor');
+			const c = document.getElementById('calc-comision');
+			if (!r || !v || !c) return;
+			const fmt = n => '$ ' + Math.round(n).toLocaleString('es-AR');
+			function calc() {
+				document.getElementById('out-reservas').textContent = r.value;
+				document.getElementById('out-valor').textContent = fmt(+v.value);
+				document.getElementById('out-comision').textContent = c.value + '%';
+				document.getElementById('calc-total').textContent = fmt(r.value * v.value * (c.value / 100) * 12);
+			}
+			[r, v, c].forEach(el => el.addEventListener('input', calc));
+			calc();
+		})();
+	</script>
+
+	<script>
+		/* Runas con scroll: bajan de a una hasta una órbita alrededor de la base,
+		   explican su beneficio y quedan orbitando y flotando. */
+		(function () {
+			const sec = document.getElementById('runas');
+			if (!sec || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+			sec.classList.add('rk-anim');
+			const runes = [...sec.querySelectorAll('.rk-rune')];
+			const crystals = runes.map(r => r.querySelector('.crystal'));
+			const shadows = runes.map(r => r.querySelector('.shadow'));
+			const steps = [...sec.querySelectorAll('.rk-step')];
+			const tabs = [...sec.querySelectorAll('.rk-tabs button')];
+			const hint = sec.querySelector('.rk-hint');
+			const fin = sec.querySelector('.rk-runes-final');
+			const ring = sec.querySelector('.rk-glow-ring');
+			const back = document.getElementById('rkBack');
+			const front = document.getElementById('rkFront');
+			const CX = 300, CY = 322, RX = 222, RY = 106, VUELTA = 45000; // una vuelta cada 45 s
+			const ease = t => 1 - Math.pow(1 - t, 3);
+			const clamp = v => Math.max(0, Math.min(1, v));
+			const prog = runes.map(() => 0);
+			let visible = false, raf = 0;
+
+			function onScroll() {
+				const total = sec.offsetHeight - window.innerHeight;
+				const p = clamp(-sec.getBoundingClientRect().top / total);
+				let landed = 0;
+				runes.forEach((r, i) => {
+					prog[i] = clamp((p - (0.04 + i * 0.2)) / 0.14);
+					r.classList.toggle('lit', prog[i] >= 1);
+					r.style.setProperty('--g', prog[i] > 0 && prog[i] < 1 ? 1 : 0);
+					if (prog[i] >= 1) landed++;
+				});
+				const active = p < 0.04 ? -1 : Math.min(3, Math.floor((p - 0.04) / 0.2));
+				const done = p > 0.86;
+				steps.forEach((s, i) => s.classList.toggle('on', i === active && !done));
+				tabs.forEach((b, i) => { b.classList.toggle('on', prog[i] >= 1); b.classList.toggle('now', i === active && !done); });
+				hint.classList.toggle('off', p > 0.08);
+				fin.classList.toggle('on', done);
+				ring.style.setProperty('--ring', (0.55 + landed * 0.12).toFixed(2));
+				ring.style.setProperty('--ringo', (landed / 4).toFixed(2));
+			}
+
+			function frame(now) {
+				const base = (now / VUELTA) * Math.PI * 2;
+				runes.forEach((r, i) => {
+					const a = base - Math.PI / 2 + i * Math.PI / 2;
+					const x = CX + RX * Math.cos(a);
+					const y = CY + RY * Math.sin(a);
+					const capa = y < CY ? back : front;
+					if (r.parentNode !== capa) capa.appendChild(r);
+					r.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') scale(1.18)');
+					const t = prog[i], e = ease(t);
+					const flota = -10 - 5 * Math.sin(now / 750 + i * 1.7);
+					const c = crystals[i];
+					c.style.opacity = t > 0 ? Math.min(1, t * 2.5) : 0;
+					shadows[i].style.opacity = (0.15 + 0.3 * e).toFixed(2) * (t > 0 ? 1 : 0);
+					c.setAttribute('transform', 'translate(0 ' + ((1 - e) * -320 + flota * e).toFixed(1) + ')');
+				});
+				raf = visible ? requestAnimationFrame(frame) : 0;
+			}
+
+			new IntersectionObserver(([en]) => {
+				visible = en.isIntersecting;
+				if (visible && !raf) raf = requestAnimationFrame(frame);
+			}).observe(sec);
+			/* Tocar un botón baja la página hasta esa runa: cae y se enciende sola */
+			tabs.forEach((b, i) => b.addEventListener('click', () => {
+				const total = sec.offsetHeight - window.innerHeight;
+				const top = sec.getBoundingClientRect().top + window.scrollY;
+				window.scrollTo({ top: top + total * (0.04 + i * 0.2 + 0.16), behavior: 'smooth' });
+			}));
+			window.addEventListener('scroll', onScroll, { passive: true });
+			window.addEventListener('resize', onScroll);
+			onScroll();
+		})();
+	</script>
+
 	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 	<script>
 		const mobileBreakpoint = 768;
