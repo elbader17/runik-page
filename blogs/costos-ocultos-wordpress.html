@@ -30,7 +30,7 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- AOS (Animate On Scroll) Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="../css/aos.css" rel="stylesheet">
     
     <!-- Configuración de Tailwind para habilitar dark mode por clase -->
     <script>
@@ -225,13 +225,18 @@
     </footer>
     
     <!-- AOS Script -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/aos.js"></script>
     <script>
-        AOS.init({
-            duration: 800,
-            once: true,
-            offset: 50,
-        });
+        if (window.AOS) {
+            AOS.init({
+                duration: 800,
+                once: true,
+                offset: 50,
+            });
+        } else {
+            // Si la librería no carga, mostrar todo el contenido sin animación
+            document.querySelectorAll('[data-aos]').forEach(el => el.removeAttribute('data-aos'));
+        }
     </script>
     
     <!-- Lógica para el botón de cambio de tema -->
