@@ -23,7 +23,7 @@
 	<title>RUNIK | Webs con reservas directas para glampings y cabañas</title>
 	<link rel="canonical" href="https://www.runik.studio/index.html">
 	<link rel="icon" type="image/x-icon" href="favicon.ico">
-	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+	<link href="./css/aos.css" rel="stylesheet">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="./dist/output.css" rel="stylesheet">
 	<link href="./css/home.css" rel="stylesheet">
@@ -674,7 +674,7 @@
 		})();
 	</script>
 
-	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+	<script src="./js/aos.js"></script>
 	<script>
 		const mobileBreakpoint = 768;
 		const defaultAnimationDuration = 600;
@@ -683,11 +683,16 @@
 		const isMobileViewport = window.innerWidth < mobileBreakpoint;
 		const activeAnimationDuration = isMobileViewport ? mobileAnimationDuration : defaultAnimationDuration;
 
-		AOS.init({
-			duration: activeAnimationDuration,
-			once: true,
-			offset: 50,
-		});
+		if (window.AOS) {
+			AOS.init({
+				duration: activeAnimationDuration,
+				once: true,
+				offset: 50,
+			});
+		} else {
+			// Si la librería no carga, mostrar todo el contenido sin animación
+			document.querySelectorAll('[data-aos]').forEach(el => el.removeAttribute('data-aos'));
+		}
 	</script>
 	
 	<script>
